@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top, rgba(249, 115, 22, 0.18), transparent 30%),
+    linear-gradient(180deg, #0b0f19 0%, #111827 45%, #0f172a 100%);
+  color: #f9fafb;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+.glass {
+  background: rgba(17, 24, 39, 0.72);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.soft-card {
+  background: linear-gradient(180deg, rgba(31,41,55,0.92), rgba(17,24,39,0.92));
+  border: 1px solid rgba(255,255,255,0.07);
+  box-shadow: 0 18px 50px rgba(0,0,0,0.22);
+}
+
+.input {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(17,24,39,0.85);
+  padding: 14px 16px;
+  color: #fff;
+  outline: none;
+}
+.input::placeholder {
+  color: #9ca3af;
+}
+.input:focus {
+  border-color: rgba(249,115,22,0.8);
+  box-shadow: 0 0 0 4px rgba(249,115,22,0.12);
+}
